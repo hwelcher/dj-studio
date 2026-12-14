@@ -2,6 +2,8 @@
 
 A browser-based multi-track music & beat-making studio built with React, TypeScript, Tailwind CSS, Vite, and the Web Audio API.
 
+![NeonBeat DJ Studio screenshot](./screenshot.png)
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) (v20.19+ or v22.12+ required) and `npm`
