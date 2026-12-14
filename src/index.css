@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #080a14;
+    color: #f1f5f9;
+    user-select: none;
+  }
+}
+
+/* Custom sleek cyber scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e1c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232b4d;
+  border-radius: 9999px;
+  border: 2px solid #0b0e1c;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00f5ff66;
+}
+
+/* Neon glows & range sliders */
+.neon-glow-cyan {
+  box-shadow: 0 0 14px rgba(0, 245, 255, 0.35), inset 0 0 8px rgba(0, 245, 255, 0.12);
+}
+
+.neon-glow-magenta {
+  box-shadow: 0 0 14px rgba(255, 43, 214, 0.35), inset 0 0 8px rgba(255, 43, 214, 0.12);
+}
+
+.neon-glow-lime {
+  box-shadow: 0 0 14px rgba(57, 255, 20, 0.3), inset 0 0 8px rgba(57, 255, 20, 0.12);
+}
+
+.neon-glow-purple {
+  box-shadow: 0 0 14px rgba(168, 85, 247, 0.35), inset 0 0 8px rgba(168, 85, 247, 0.12);
+}
+
+.neon-glow-amber {
+  box-shadow: 0 0 14px rgba(255, 184, 0, 0.35), inset 0 0 8px rgba(255, 184, 0, 0.12);
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 12px rgba(0, 245, 255, 0.65);
+}
+
+.neon-text-magenta {
+  text-shadow: 0 0 12px rgba(255, 43, 214, 0.65);
+}
+
+/* Custom range input styling */
+input[type="range"].cyber-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #1a213d;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].cyber-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #00f5ff;
+  box-shadow: 0 0 8px rgba(0, 245, 255, 0.85);
+  cursor: pointer;
+  border: 2px solid #080a14;
+  transition: transform 0.1s ease;
+}
+
+input[type="range"].cyber-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pulse-record {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.75);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(244, 63, 94, 0);
+  }
+}
+
+.animate-pulse-record {
+  animation: pulse-record 1.2s infinite;
+}
