@@ -12,7 +12,7 @@ A browser-based multi-track music & beat-making studio built with React, TypeScr
 1. **Clone the repository:**
 
    ```bash
-   git clone <repo-url>
+   git clone git@github.com:hwelcher/dj-studio.git
    cd dj-studio
    ```
 
